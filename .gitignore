@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.idea/
+.venv/
+hippo-dataset*/
+processed*/
+runs/
+predictions/
+outputs/
+*.nii
+*.nii.gz
+*.zip
